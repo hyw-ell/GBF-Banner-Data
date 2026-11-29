@@ -1,5 +1,29 @@
 [
 	{
+		"path": "/2026/November/212200.json",
+		"id": "212200",
+		"key": "5w8y6bka",
+		"start": "7 p.m., Nov 29, 2026 (JST)",
+		"end": "11:59 a.m., Nov 30, 2026 (JST)",
+		"featuredItemIDs": [
+			"1040029700",
+			"1040123000",
+			"1040221300"
+		],
+		"seasons": [],
+		"series": [
+			"Fantasy",
+			"4 Saints"
+		],
+		"totalRate1": 99.678,
+		"totalRate2": 99.811,
+		"drawRates": {
+			"SS Rare": "3.00%",
+			"S Rare": "15.00%",
+			"Rare": "82.00%"
+		}
+	},
+	{
 		"path": "/2026/November/212190.json",
 		"id": "212190",
 		"key": "5w8y6bka",
