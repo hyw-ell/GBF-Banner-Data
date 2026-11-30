@@ -17238,5 +17238,51 @@
 		"voice_actor": "Kensho Ono",
 		"weapon_name": "Ignition Bandages",
 		"weapon_id": "1040622600"
+	},
+	{
+		"number": "814",
+		"id": "3040687000",
+		"name": "Ra",
+		"short_name": "Ra",
+		"style": "Attack",
+		"rarity": "SS Rare",
+		"element": "Wind",
+		"uncaps": 4,
+		"specialties": [
+			"Melee",
+			"Bow"
+		],
+		"series": [
+			"Holiday"
+		],
+		"races": [
+			"Primal"
+		],
+		"voice_actor": "Yu Sasahara",
+		"weapon_name": "Ra en Peret",
+		"weapon_id": "1040622800"
+	},
+	{
+		"number": "815",
+		"id": "3040688000",
+		"name": "Veight",
+		"short_name": "Veight",
+		"style": "Special",
+		"rarity": "SS Rare",
+		"element": "Light",
+		"uncaps": 4,
+		"specialties": [
+			"Dagger",
+			"Staff"
+		],
+		"series": [
+			"Holiday"
+		],
+		"races": [
+			"Unknown"
+		],
+		"voice_actor": "Yuki Kaji",
+		"weapon_name": "Azoth Spire",
+		"weapon_id": "1040221800"
 	}
 ]
